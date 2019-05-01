@@ -1,6 +1,4 @@
 # Value Proposition
-## ¿Por qué usar microservicios?
-* Permite dividir al equipo en grupos por servicios
-* Hace más eficiente el uso de la aplicación
-* Es más facil encontrar errores en el código
-* Previene crashes causados por un alto flujo de usuarios
+## ¿Por qué usar YaPay?
+* Provee a dueños de empresas una pasarela de pago libre de comisones
+* Le da a los clientes un método de pago online más sencillo, sin necesidad de una tarjeta a la mano
