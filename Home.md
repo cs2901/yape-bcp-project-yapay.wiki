@@ -1,5 +1,5 @@
 Welcome to the yape-bcp-project-yapay wiki!
 
-* [Target User Profile](https://github.com/cs2901/yape-bcp-project-microyape/wiki/Target-User-Profile)
+* [Target User Profile](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Target-User-Profile)
 
-* [Value Proposition](https://github.com/cs2901/yape-bcp-project-microyape/wiki/Value-Proposition)
+* [Value Proposition](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Value-Proposition)
