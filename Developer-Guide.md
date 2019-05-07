@@ -89,6 +89,5 @@
 * v1.2: Tab that will show a random amount of money to pay, the company name and a nonfunctional pay button
 * v1.3: Amount showed is linked to the QR information and a pay button  will make a transaction
 
-# Gantt chart
 # Components diagram
 # Code structure
