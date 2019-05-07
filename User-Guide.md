@@ -181,12 +181,6 @@ END USE CASE
 
 END USE CASE
 
-# Other Non-Functional Requirements
-* QR code validation time
-* Response time of POST request
-* Bank server response
-* Programming language
-
 # Glossary
 * **Payment Gateway(Pasarela de pago):** A payment gateway is an e-commerce service that processes credit card payments for online and traditional brick and mortar stores.
 * **Encryption:** The method by which plaintext or any other type of data is converted from a readable form to an encoded version that can only be decoded by another entity if they have access to a decryption key.
