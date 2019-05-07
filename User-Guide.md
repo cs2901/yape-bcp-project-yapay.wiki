@@ -75,55 +75,121 @@ Out of the 192 people, 19 own an e-commerce business. 94.7% confirmed that they 
 3. As an online shopper, I can choose from which account I can pay with and which currency.
 
 # Use Cases
-###As an online shopper, I can make payments faster
-**System: **Online shopping platform
-**User Case: **UC01 Buying an item online with Yape
-**Actor: **User
-**Preconditions: **Be logged-in in the Yape app
-**MSS: **
-1- User decides to buy an item online
-2- Website shows Yape as a payment method
-3- User clicks on Yape
-4- Website shows a QR
-5- User opens their Yape app to continue transaction (UC02)
-6- Website shows a confirmation in the payment method and continues with the next step
+## As an online shopper, I can make payments faster
+**System:** Online shopping platform
+
+**User Case:** UC01 Buying an item online with Yape
+
+**Actor:** User
+
+**Preconditions:** Be logged-in in the Yape app
+
+**MSS:**
+1. User decides to buy an item online
+2. Website shows Yape as a payment method
+3. User clicks on Yape
+4. Website shows a QR
+5. User opens their Yape app to continue transaction (UC02)
+6. Website shows a confirmation in the payment method and continues with the next step
+
 END USE CASE
-**Extensions: **
-Extensions:
+
+**Extensions:**
+
 5.1 User chooses to stop the transaction in Yape App
-    5.1.1 Website shows a message of “Could not complete purchase” or “Purchase cancelled”
-    5.1.2. Return to step 2
 
-###As an online shopper, I know my information is secure
-**System: **Online shopping platform
-**User Case: **
-**Actor: **
-**Preconditions: **
-**MSS: **
-**Extensions: **
+5.1.1 Website shows a message of “Could not complete purchase” or “Purchase cancelled”
 
-###As an online seller, I can setup my payment gateway easily
-**System: **Online shopping platform
-**User Case: **
-**Actor: **
-**Preconditions: **
-**MSS: **
-**Extensions: **
+5.1.2. Return to step 2
 
-###As an online seller, I can change my bank account associated with my Yape business profile
-**System: **Online shopping platform
-**User Case: **
-**Actor: **
-**Preconditions: **
-**MSS: **
-**Extensions: **
+## As an online shopper, I know my information is secure
+**System:** Yape App
 
-###As the Yape team I can collect analytics about the payments made with YaPay
-**System: **Online shopping platform
-**User Case: **
-**Actor: **
-**Preconditions: **
-**MSS: **
-**Extensions: **
+**User Case:** UC02 Using the Yape app for online shopping confirmation
+
+**Actor:** User
+**Preconditions:** User paying online in a website that has Yape as a payment method
+
+**MSS:**
+1. User enters Yape App
+2. User access the QR code scanner
+3. User reads the QR code shown on the website with the QR scanner
+4. Yape App shows a non-editable amount with the price of the item and name of the online shop
+5. Yape App asks for a confirmation of the transaction
+6. User confirms transaction
+7. Yape app returns to main screen
+
+END USE CASE
+
+**Extensions:**
+
+5.1 User chooses to stop the transaction
+
+5.1.1. Jump to step 7
+
+### As an online seller, I can setup my payment gateway easily
+**System:** Online shopping platform
+
+**User Case:** UC03 Incorporate YaPay
+
+**Actor:** Seller
+
+**Preconditions:** Have Yape business account
+
+**MSS:**
+1. Seller wants to incorporate YaPay
+2. Seller copies YaPay script to their payment platform
+3. Seller links YaPay to their Yape account
+4. Payment platform is now ready to use Yapay
+5. Seller promotes Yape to their clients
+
+END USE CASE
+
+### As an online seller, I can change my bank account associated with my Yape business profile
+**System:** Online selling platform
+
+**User Case:** UC04 Change bank account linked to Yape
+
+**Actor:** Seller
+
+**Preconditions:** Have Yape business account
+
+**MSS:**
+1. Seller wants to change his account linked to Yape Business
+2. Seller logs in to their Yape account 
+3. Seller goes to the "my profile" section
+4. Seller changes the bank account number associated.
+
+END USE CASE
+
+### As the Yape team I can collect analytics about the payments made with YaPay
+**System:** Online selling platform
+
+**User Case:** UC05 Collect statistics
+
+**Actor:** User
+
+**Preconditions:** Tracking code has been placed
+
+**MSS:**
+1. User decides to buy product with yape
+2. User scans (UC01)
+3. Frontend displays confirmation message
+4. Backend sends report of transaction to the analytic service
+5. Data is collected
+6. Marketing team process data for analytics
+
+END USE CASE
+
 # Other Non-Functional Requirements
+* QR code validation time
+* Response time of POST request
+* Bank server response
+* Programming language
+
 # Glossary
+* **Payment Gateway(Pasarela de pago):** A payment gateway is an e-commerce service that processes credit card payments for online and traditional brick and mortar stores.
+* **Encryption:** The method by which plaintext or any other type of data is converted from a readable form to an encoded version that can only be decoded by another entity if they have access to a decryption key.
+* **QR code:** QR, Quick Response, is a trademark for a type of matrix barcode that contains information about the item to which it is attached.
+* **Checkout:** Part of the process of online shopping in which the customer enters delivery information and pays for the item.
+* **Shopping cart:** Piece of e-commerce software on a web server that allows visitors to an Internet site to select items for eventual purchase.
