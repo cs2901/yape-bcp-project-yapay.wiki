@@ -59,7 +59,7 @@
 * v1.4: QR is encrypted and can only be scanned and decoded with the Yape QR scanner.  If user doesn’t scans the QR in a specific amount of time (5 minutes), it expires and becomes invalid.
 
 **Camila Fernandez and Andrea Velasquez: Database**
-* v1.2: Database planning(Entity-Relation and relational map)
+* v1.2: Database design(Entity-Relation and relational map)
 * v1.3: Functions to create, delete and modify database objects
 * v1.4: Indexation and adding functions to Postgres
 
