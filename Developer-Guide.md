@@ -12,7 +12,7 @@
 * Encryption
 * Expiration
 2. Database
-* Planning
+* Design
 * Data access objects
 * Indexing
 * Postgres functions
