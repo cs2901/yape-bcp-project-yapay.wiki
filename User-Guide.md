@@ -75,108 +75,94 @@ Out of the 192 people, 19 own an e-commerce business. 94.7% confirmed that they 
 3. As an online shopper, I can choose from which account I can pay with and which currency.
 
 # Use Cases
+
+## UC01
 **System:** Online shopping platform
 
-**User Case:** UC01 Buying an item online with Yape
+**User Case:** UC01 Buying online with Yape
 
-**Actor:** User
+**Actor:** Online shopper
 
 **Preconditions:** Be logged-in in the Yape app
 
 **MSS:**
-1. User is in checkout page
-2. Website shows Yape as a payment method
-3. User clicks on Yape
-4. Website shows a QR
-5. User opens their Yape app to continue transaction (UC02)
-6. Website shows a confirmation in the payment method and continues with the next step
+1. Online shopper is in checkout page
+2. Online shopping platform shows Yape as a payment method
+3. Online shopper clicks on Yape
+4. Online shopping platform shows a QR
+5. Online shopper opens their Yape app to continue transaction (UC02)
+6. Online shopping platform shows a confirmation in the payment method and continues with the next step
 
 END USE CASE
 
 **Extensions:**
 
-5.1 User chooses to stop the transaction in Yape App
+5.1 Online shopper chooses to stop the transaction in Yape App
 
-5.1.1 Website shows a message of “Could not complete purchase” or “Purchase cancelled”
+5.1.1 Online shopping platform shows a message of “Could not complete purchase” or “Purchase cancelled”
 
 5.1.2. Return to step 2
 
-
+## UC02
 **System:** Yape App
 
 **User Case:** UC02 Using the Yape app for online shopping confirmation
 
-**Actor:** User
-**Preconditions:** User paying online in a website that has Yape as a payment method
+**Actor:** Online shopper
+
+**Preconditions:** Online shopper paying online in a website that has Yape as a payment method
 
 **MSS:**
-1. User enters Yape App
-2. User access the QR code scanner
-3. User reads the QR code shown on the website with the QR scanner
-4. Yape App shows a non-editable amount with the price of the item and name of the online shop
+1. Online shopper opens the Yape App
+2. Online shopper opens the QR code scanner
+3. Online shopper reads the QR code shown on the online selling platform with the QR scanner in their phone
+4. Yape App shows a non-editable amount with the price of the item and name of the online selling platform
 5. Yape App asks for a confirmation of the transaction
-6. User confirms transaction
+6. Online shopper confirms transaction
 7. Yape app returns to main screen
 
 END USE CASE
 
 **Extensions:**
 
-5.1 User chooses to stop the transaction
+5.1 Online shopper chooses to stop the transaction
 
 5.1.1. Jump to step 7
 
-### As an online seller, I can setup my payment gateway easily
+## UC03
 **System:** Online shopping platform
 
 **User Case:** UC03 Incorporate YaPay
 
-**Actor:** Seller
+**Actor:** Online seller
 
-**Preconditions:** Have Yape business account
+**Preconditions:** Have a Yape business account
 
 **MSS:**
-1. Seller wants to incorporate YaPay
-2. Seller copies YaPay script to their payment platform
-3. Seller links YaPay to their Yape account
-4. Payment platform is now ready to use Yapay
-5. Seller promotes Yape to their clients
+1. Online seller wants to incorporate YaPay
+2. Online seller copies the YaPay script to their payment platform
+3. Online seller links YaPay to their Yape account
+4. The online shopping platform is now ready to use Yapay
+5. Online seller promotes Yape to their clients
 
 END USE CASE
 
-### As an online seller, I can change my bank account associated with my Yape business profile
-**System:** Online selling platform
+## UC05
+**System:** Online shopping platform
 
-**User Case:** UC04 Change bank account linked to Yape
+**User Case:** UC05 Collect information about the payments done with YaPay
 
-**Actor:** Seller
-
-**Preconditions:** Have Yape business account
-
-**MSS:**
-1. Seller wants to change his account linked to Yape Business
-2. Seller logs in to their Yape account 
-3. Seller goes to the "my profile" section
-4. Seller changes the bank account number associated.
-
-END USE CASE
-
-### As the Yape team I can collect analytics about the payments made with YaPay
-**System:** Online selling platform
-
-**User Case:** UC05 Collect statistics
-
-**Actor:** User
+**Actor:** Online shopper
 
 **Preconditions:** Tracking code has been placed
 
 **MSS:**
-1. User decides to buy product with yape
-2. User scans (UC01)
+1. Online shopper decides to pay with Yape
+2. Online shopper scans (UC01)
 3. Frontend displays confirmation message
 4. Backend sends report of transaction to the analytic service
 5. Data is collected
-6. Marketing team process data for analytics
+6. Yape team process data for analytics
 
 END USE CASE
 
