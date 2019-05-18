@@ -75,7 +75,6 @@ Out of the 192 people, 19 own an e-commerce business. 94.7% confirmed that they 
 3. As an online shopper, I can choose from which account I can pay with and which currency.
 
 # Use Cases
-## As an online shopper, I can make payments faster
 **System:** Online shopping platform
 
 **User Case:** UC01 Buying an item online with Yape
@@ -85,7 +84,7 @@ Out of the 192 people, 19 own an e-commerce business. 94.7% confirmed that they 
 **Preconditions:** Be logged-in in the Yape app
 
 **MSS:**
-1. User decides to buy an item online
+1. User is in checkout page
 2. Website shows Yape as a payment method
 3. User clicks on Yape
 4. Website shows a QR
@@ -102,7 +101,7 @@ END USE CASE
 
 5.1.2. Return to step 2
 
-## As an online shopper, I know my information is secure
+
 **System:** Yape App
 
 **User Case:** UC02 Using the Yape app for online shopping confirmation
