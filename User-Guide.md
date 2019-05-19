@@ -1,4 +1,6 @@
 # Introduction
+YaPay aims to provide e-commerce owners with an easy-to-implement payment gateway without fees, based upon the Yape app by BCP. The gateway can be inserted into the seller's page and configured easily so that a Yapero can pay any order through Yape just by scanning a QR code. This project consists of developing a dummy online shopping platform and a dummy Yape App that provide these functionalities.
+
 # Requirements
 # Features
 # FAQ
@@ -15,6 +17,7 @@
 * **Business Account:** A special Yape account made for businesses that can exceed the usual limit of S/.1000 for receiving and S/.500 for paying. As of now, the amount permitted per business account is handled by the Yape Team personally.
 * **Online Shopping Platform:** The different online shopping sites.
 * **E-commerce:** Is the buying and selling of goods or services using the internet, and the transfer of money and data to execute these transactions.
+* **Yapero:** Person that uses the Yape app. 
 
 # Anexo A
 [Link to Anexo A](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Anexo-A)
