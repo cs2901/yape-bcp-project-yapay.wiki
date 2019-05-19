@@ -1,4 +1,3 @@
-# Product Survey
 ### Related Products:
 * **[Mercado Libre:](https://www.mercadopago.com.pe/como-cobrar/codigo-qr?gclid=EAIaIQobChMI4cGt_oeI4gIVBEGGCh39bgLuEAAYASAAEgIIvfD_BwE)** Mercado Pago is Mercado Libre's payment gateway. One of its features is being able to generate a unique QR code for a business. A customer can then pay by scanning the QR in the Mercado Libre or Mercado Pago app and entering the amount they want to pay. While it does not charge any commission, it also does not support e-commerce transactions, making it different from YaPay.
 * **[VisaNet:](https://www.visanet.com.pe/innovaciones/QR)** This uses the same method as Mercado Libre. The differences are that the customer pays in their preferred electronic wallet application such as Interbank's Wallie. It does charge the standard POS VisaNet commission.
