@@ -2,6 +2,33 @@
 YaPay aims to provide e-commerce owners with an easy-to-implement payment gateway without fees, based upon the Yape app by BCP. The gateway can be inserted into the seller's page and configured easily so that a Yapero can pay any order through Yape just by scanning a QR code. This project consists of developing a dummy online shopping platform and a dummy Yape App that provide these functionalities.
 
 # Requirements
+### Functional
+* Confirmation email of payment
+* Scan QR from the webpage
+* View purchase details
+* Confirm or decline pay
+* QR pop-up with instructions
+* Read only field total amount of orden
+* “Buy with yape” button
+* Validation in database
+* Show error message
+* Open camera
+* Send data report
+* QR creation
+* QR encryption
+* QR expiration
+* QR scan detection
+### Non functional
+* Confirmation email must be sent within 24 hours
+* Confirmation time response of QR when scanning within 5 seconds 
+* Bank server response time less than 5 minutes
+* Java as programing language
+* Online seller should receive the money within 1 hour
+* Discount in bank account to online shopper within 1 hour
+* QR must only be used once
+* QR validation time only for 5 minutes
+* QR creation time within 1 minutes
+* Read QR in less than 30 seconds
 # Features
 # FAQ
 
