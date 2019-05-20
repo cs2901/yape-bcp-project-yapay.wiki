@@ -34,7 +34,7 @@ YaPay aims to provide e-commerce owners with an easy-to-implement payment gatewa
 * Make payment: pay
 * Cancel payment: cancel
 * Open camera to scan QR: QR
-* Send ticket to e-mail: Send e-mail
+* Send ticket to e-mail: Send e-mail with ticket
 # FAQ
 
 # Glossary
