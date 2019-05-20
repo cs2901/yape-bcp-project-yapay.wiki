@@ -30,6 +30,10 @@ YaPay aims to provide e-commerce owners with an easy-to-implement payment gatewa
 * QR creation time within 1 minutes
 * Read QR in less than 30 seconds
 # Features
+* Pay with Yape: Yapay
+* Make payment: pay
+* Cancel payment: cancel
+* Open camera to scan QR: QR
 # FAQ
 
 # Glossary
