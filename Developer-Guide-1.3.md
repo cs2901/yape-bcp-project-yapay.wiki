@@ -58,9 +58,11 @@ YaPay aims to provide e-commerce owners with an easy-to-implement payment gatewa
 ### Architecture Diagram
 ![Architecture Diagram](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/architecture_diagram.png)
 ### Components
-#### Component A
+#### Component Payment
 ##### Description
-##### Class Diagram of Component A
+WIP
+##### Class Diagram of Component Payment
+![Payment Class Diagram](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/PaymentClassDiagram.png)
 ### Interactions between components
 # F.A.Q.
 # Glossary
