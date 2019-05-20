@@ -40,7 +40,7 @@ YaPay aims to provide e-commerce owners with an easy-to-implement payment gatewa
 # FAQ
 * **Where are the user stories and/or use cases?**
 In [Anexo A](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Anexo-A)
-* **I don't understand a specific term. Can I get a definition here? **
+* **I don't understand a specific term. Can I get a definition here?**
 Yes, in the glossary section here in the [User Guide](https://github.com/cs2901/yape-bcp-project-yapay/wiki/User-Guide)
 * **Is there a mock-up?**
 Yes, in the [Mock-up page](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Mock-up)
