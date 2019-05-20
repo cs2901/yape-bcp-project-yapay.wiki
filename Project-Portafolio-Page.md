@@ -11,7 +11,31 @@ YaPay aims to provide e-commerce owners with an easy-to-implement payment gatewa
 ## Contributions to the User Guide:
 ## Contributions to the Developer Guide:
 # Guillermo Franco
+## Summary of Contributions:
+* Code contributed:
+* Features implemented:
+* Contributions to project management
+* Evidence of helping others
+
+## Contributions to the User Guide:
+## Contributions to the Developer Guide:
 
 # Camila Fernandez
+## Summary of Contributions:
+* Code contributed:
+* Features implemented:
+* Contributions to project management
+* Evidence of helping others
+
+## Contributions to the User Guide:
+## Contributions to the Developer Guide:
 
 # Andrea Velasquez
+## Summary of Contributions:
+* Code contributed:
+* Features implemented:
+* Contributions to project management
+* Evidence of helping others
+
+## Contributions to the User Guide:
+## Contributions to the Developer Guide:
