@@ -36,7 +36,20 @@ YaPay aims to provide e-commerce owners with an easy-to-implement payment gatewa
 * Open camera to scan QR: QR
 * Send ticket to e-mail: Send e-mail with ticket
 * Send data: Send data
+
 # FAQ
+* **Where are the user stories and/or use cases?**
+In [Anexo A](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Anexo-A)
+* **I don't understand a specific term. Can I get a definition here? **
+Yes, in the glossary section here in the [User Guide](https://github.com/cs2901/yape-bcp-project-yapay/wiki/User-Guide)
+* **Is there a mock-up?**
+Yes, in the [Mock-up page](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Mock-up)
+* **Is there a product survey to validate the reciprocation of this project?**
+Yes, in the [Product Survey page](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Product-Survey)
+* **Is there a target user defined?**
+Yes, we define them here in the Glossary section and in the (Target User Profile page)[https://github.com/cs2901/yape-bcp-project-yapay/wiki/Target-User-Profile]
+* **Where is the value proposition?**
+In the [Value Proposition page](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Value-Proposition)
 
 # Glossary
 * **Payment Gateway(Pasarela de pago):** A payment gateway is an e-commerce service that processes credit card payments for online and traditional brick and mortar stores.
