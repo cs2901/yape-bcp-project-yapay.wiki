@@ -11,3 +11,5 @@
 ### Cancel payment: cancel
 * On the app, when the QR is scan successfully the screen will show the name of the company where the shopper is buying from along with the amount to pay. Bellow, there will be a button to cancel. When clicked, it will return the shopper to the QR scanner.
 
+### Send ticket to e-mail: Send e-mail
+* On the app, after successfully paying, there will be a button to send a copy of the ticket to the shopper’s e-mail via Yape. This button can be clicked optional by the shopper. 
