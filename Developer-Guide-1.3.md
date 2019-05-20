@@ -16,6 +16,10 @@ YaPay aims to provide e-commerce owners with an easy-to-implement payment gatewa
 
 ### Send ticket to e-mail: Send e-mail
 * On the app, after successfully paying, there will be a button to send a copy of the ticket to the shopper’s e-mail via Yape. This button can be clicked optional by the shopper. 
+
+### Send Yapay payment data to the Yape Team: Data Report
+* Data of each transaction will be stored in a database. Each week the payments will be collected and send to the Yape team handler.
+
 ## Web Frontend
 **Camila Fernandez: Product list**
 * v1.2: Show list of products with descriptions and pictures, no need of visually appealing design. Add simple button.
