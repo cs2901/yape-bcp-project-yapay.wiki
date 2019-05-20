@@ -53,14 +53,6 @@ YaPay aims to provide e-commerce owners with an easy-to-implement payment gatewa
 * v1.3: Amount showed is linked to the QR information and a pay button  will make a transaction
 
 # Design
-We will use the following subcomponents for each object of the YaPay backend:
-* **Controller:** The API to interact through HTTP requests with the object
-* **Data Access Service (DAS):** This class implements the DAO interface to read and write into the object's table inside the database
-* **Data Access Object (DAO):** This interface abstracts and declares the methods that the DAS will use
-* **Model:** The raw class of the object, with its attributes and methods
-* **Service:** This class acts as an intermediate between the DAS/DAO and the controller of the object
-
-These subcomponents are shown in the Architecture Diagram section of this page
 ## Architecture
 ### Class Diagrams
 ### Architecture Diagram
@@ -72,5 +64,10 @@ These subcomponents are shown in the Architecture Diagram section of this page
 ### Interactions between components
 # F.A.Q.
 # Glossary
-* E-commerce: Is the buying and selling of goods or services using the internet, and the transfer of money and data to execute these transactions.
-* 
+* **E-commerce**: Is the buying and selling of goods or services using the internet, and the transfer of money and data to execute these transactions.
+* Subcomponents of each object of the YaPay backend:
+    * **Controller:** The API to interact through HTTP requests with the object
+    * **Data Access Service (DAS):** This class implements the DAO interface to read and write into the object's table inside the database
+    * **Data Access Object (DAO):** This interface abstracts and declares the methods that the DAS will use
+    * **Model:** The raw class of the object, with its attributes and methods
+    * **Service:** This class acts as an intermediate between the DAS/DAO and the controller of the object  
