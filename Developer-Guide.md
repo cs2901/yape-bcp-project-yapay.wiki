@@ -79,6 +79,8 @@ YaPay aims to provide e-commerce owners with an easy-to-implement payment gatewa
 ![Architecture Diagram](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/architecture_diagram.png)
 
 ### Components Diagrams
+Note: In SpringBoot, controllers and services are implicit singletons. A Spring singleton is different from the singleton pattern. One of the key differences is that a Singleton Pattern defines one object per classloader, while a Spring Singleton defines one object per container and bean. More information, [here](https://www.javadevjournal.com/spring/spring-singleton-vs-singleton-pattern/).
+
 #### Component: Payment
 ##### Description
 The payment component contains information about a transaction (total price and the E-commerce name to be displayed on the Yape App). It is created when the online shopper clicks on the "Pay with Yape" option. Consequently, the payment object can be an incomplete transaction (where online shopper has not payed yet).
