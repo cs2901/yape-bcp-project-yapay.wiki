@@ -37,16 +37,18 @@ YaPay aims to provide e-commerce owners with an easy-to-implement payment gatewa
 
 # Andrea Velasquez
 ## Summary of Contributions:
-* Code contributed:
+* Code contributed: 
 * Features implemented:
-* Contributions to project management
+* Contributions to project management: Gantt chart
 * Evidence of helping others
 
 ## Contributions to the User Guide:
+* Anexo A
 ## Contributions to the Developer Guide:
 * QR feature
 * QR Class diagram
 * Interaction between components
+* FAQ
 
 # Alessia Yi
 ## Summary of Contributions:
