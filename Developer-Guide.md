@@ -79,7 +79,7 @@ YaPay aims to provide e-commerce owners with an easy-to-implement payment gatewa
 ![Architecture Diagram](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/architecture_diagram.png)
 
 ### Components Diagrams
-Note: In SpringBoot, controllers and services are implicit singletons. A Spring singleton is different from the singleton pattern. One of the key differences is that a Singleton Pattern defines one object per classloader, while a Spring Singleton defines one object per container and bean. More information, [here](https://www.javadevjournal.com/spring/spring-singleton-vs-singleton-pattern/).
+Note: In SpringBoot, controllers and services are implicit singletons. A Spring singleton is different from the singleton pattern. This is explained in the Glossary section.
 
 #### Component: Payment
 ##### Description
@@ -112,6 +112,9 @@ The Data Report component sends payment reports to the Yape Team Report Handler.
 
 # F.A.Q.
 # Glossary
+* **Springboot**: Java Framework used to create microservices.
+* **Spring bean**: A bean is an object that is instantiated, assembled, and otherwise managed by a Spring IoC container (Springboot documentation)[https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#beans-introduction].
+* **Spring IoC**: Spring Inversion of Control. In Spring, is the core that manages objects from classes across the application and creates its dependencies.
 * **E-commerce**: Is the buying and selling of goods or services using the internet, and the transfer of money and data to execute these transactions.
 * Subcomponents of each object of the YaPay backend:
     * **Controller:** The API to interact through HTTP requests with the object
@@ -119,3 +122,6 @@ The Data Report component sends payment reports to the Yape Team Report Handler.
     * **Data Access Object (DAO):** This interface abstracts and declares the methods that the DAS will use
     * **Model:** The raw class of the object, with its attributes and methods
     * **Service:** This class acts as an intermediate between the DAS/DAO and the controller of the object  
+* **Singleton Pattern**: Software design pattern where an object can be only instantiated once per class. 
+* **Spring Singleton**: Concept used in the Spring Framework to refer to a class that can only have an instance per container and bean. This is the key difference with the Singleton Pattern. For a more detailed information, [click here](https://www.javadevjournal.com/spring/spring-singleton-vs-singleton-pattern/).
+
