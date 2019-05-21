@@ -15,14 +15,13 @@ YaPay aims to provide e-commerce owners with an easy-to-implement payment gatewa
 ## Summary of Contributions:
 * Code contributed:
 * Features implemented:
-* Contributions to project management: Setting up issues and managing them.
+* Contributions to project management: Setting up issues and managing them, Mock-up.
 * Evidence of helping others
 
 ## Contributions to the User Guide:
 * Anexo A
 * Glossary
 * FAQ
-* Mock-up
 
 ## Contributions to the Developer Guide:
 
