@@ -76,12 +76,36 @@ YaPay aims to provide e-commerce owners with an easy-to-implement payment gatewa
 ### Architecture Diagram
 ![Architecture Diagram](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/architecture_diagram.png)
 ### Components
-#### Component Payment
+
+#### Component: Payment
 ##### Description
 WIP
 ##### Class Diagram of Component Payment
-![Payment Class Diagram](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/PaymentClassDiagram.png)
+![Payment Class Diagram](https://user-images.githubusercontent.com/33611986/58066391-cd16cd80-7b4e-11e9-9f1f-1b9d397652a8.png)
+
+#### Component: QR
+##### Description
+WIP
+##### Class Diagram of Component QR
+![Payment Class Diagram](https://user-images.githubusercontent.com/33611986/58066408-db64e980-7b4e-11e9-89de-bf1b04829f8f.png)
+
+#### Component: Data Report
+##### Description
+WIP
+##### Class Diagram of Component Data Report
+![Data Report Class Diagram](https://user-images.githubusercontent.com/33611986/58066424-e7e94200-7b4e-11e9-9d81-23e3d04a379a.png)
+
 ### Interactions between components
+#### Show QR
+
+
+#### Confirmation Page
+
+
+#### Expired QR
+
+
+
 # F.A.Q.
 # Glossary
 * **E-commerce**: Is the buying and selling of goods or services using the internet, and the transfer of money and data to execute these transactions.
