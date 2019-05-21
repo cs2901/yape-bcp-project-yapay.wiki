@@ -47,7 +47,7 @@ Yes, in the [Mock-up page](https://github.com/cs2901/yape-bcp-project-yapay/wiki
 * **Is there a product survey to validate the reciprocation of this project?**
 Yes, in the [Product Survey page](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Product-Survey)
 * **Is there a target user defined?**
-Yes, we define them here in the Glossary section and in the (Target User Profile page)[https://github.com/cs2901/yape-bcp-project-yapay/wiki/Target-User-Profile]
+Yes, we define them here in the Glossary section and in the [Target User Profile page](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Target-User-Profile)
 * **Where is the value proposition?**
 In the [Value Proposition page](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Value-Proposition)
 
