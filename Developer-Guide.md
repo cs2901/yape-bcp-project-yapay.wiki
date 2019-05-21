@@ -111,6 +111,11 @@ The Data Report component sends payment reports to the Yape Team Report Handler.
 
 
 # F.A.Q.
+* I don't understand the word *x*: Check the glossary section above.
+* Where can I find each version feature? In the [Features by Version section](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Features-by-Version), or in this same page.
+* How does the Yapay backend work? Here, in the [Developer Guide](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Developer-Guide) check the architecture design. Still curious? All the Design section provides information about components shown in the architecture.
+
+
 # Glossary
 * **Springboot**: Java Framework used to create microservices.
 * **Spring bean**: A bean is an object that is instantiated, assembled, and otherwise managed by a Spring IoC container (Springboot documentation)[https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#beans-introduction].
