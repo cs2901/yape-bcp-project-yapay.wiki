@@ -48,7 +48,7 @@
 ## UC01
 **System:** Online shopping platform
 
-**User Case:** UC01 Buying online with Yape
+**Use Case:** UC01 Buying online with Yape
 
 **Actor:** Online shopper
 
@@ -75,7 +75,7 @@ END USE CASE
 ## UC02
 **System:** Yape App
 
-**User Case:** UC02 Using the Yape app for online shopping confirmation
+**Use Case:** UC02 Using the Yape app for online shopping confirmation
 
 **Actor:** Online shopper
 
@@ -101,7 +101,7 @@ END USE CASE
 ## UC03
 **System:** Online shopping platform
 
-**User Case:** UC03 Incorporate YaPay
+**Use Case:** UC03 Incorporate YaPay
 
 **Actor:** Online seller
 
@@ -119,7 +119,7 @@ END USE CASE
 ## UC05
 **System:** Online shopping platform
 
-**User Case:** UC05 Collect information about the payments done with YaPay
+**Use Case:** UC05 Collect information about the payments done with YaPay
 
 **Actor:** Online shopper
 
