@@ -101,7 +101,7 @@ The Data Report component sends payment reports to the Yape Team Report Handler.
 
 ### Interactions between components
 #### Show QR
-![Show QR](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/ShowQR_InteractionBetweenComponents.png)
+![Show QR](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/ShowQR.png)
 
 #### Confirmation Page
 ![Confirmation Page](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/ConfirmationPage.png)
