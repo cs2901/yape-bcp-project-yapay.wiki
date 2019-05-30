@@ -136,4 +136,3 @@ The Data Report component sends payment reports to the Yape Team Report Handler.
     * **Service:** This class acts as an intermediate between the DAS/DAO and the controller of the object  
 * **Singleton Pattern**: Software design pattern where an object can be only instantiated once per class. 
 * **Spring Singleton**: Concept used in the Spring Framework to refer to a class that can only have an instance per container and bean. This is the key difference with the Singleton Pattern. For a more detailed information, [click here](https://www.javadevjournal.com/spring/spring-singleton-vs-singleton-pattern/).
-
