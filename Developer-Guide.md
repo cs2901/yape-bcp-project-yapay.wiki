@@ -76,7 +76,7 @@ YaPay aims to provide e-commerce owners with an easy-to-implement payment gatewa
 ![Class Diagram](https://user-images.githubusercontent.com/33611986/58066937-1e27c100-7b51-11e9-8ad5-cb0b2d39c43e.png)
 
 ### Architecture Diagram
-![Architecture Diagram](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/architecture_diagram.png)
+![Architecture Diagram](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/ArchitectureDiagram.png)
 
 ### Components Diagrams
 Note: In SpringBoot, controllers and services are implicit singletons. A Spring singleton is different from the singleton pattern. This is explained in the Glossary section.
@@ -101,7 +101,7 @@ The Data Report component sends payment reports to the Yape Team Report Handler.
 
 ### Interactions between components
 #### Show QR
-![Show QR](https://user-images.githubusercontent.com/33611986/58066778-6e525380-7b50-11e9-98ad-a0f4231d2692.png)
+![Show QR](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/ShowQR_InteractionBetweenComponents.png)
 
 #### Confirmation Page
 ![Confirmation Page](https://user-images.githubusercontent.com/33611986/58066781-701c1700-7b50-11e9-9d40-faa1deaedaa9.png)
