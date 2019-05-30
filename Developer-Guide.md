@@ -106,8 +106,11 @@ The Data Report component sends payment reports to the Yape Team Report Handler.
 #### Confirmation Page
 ![Confirmation Page](https://user-images.githubusercontent.com/33611986/58066781-701c1700-7b50-11e9-9d40-faa1deaedaa9.png)
 
-#### Expired QR
-![Expired QR](https://user-images.githubusercontent.com/33611986/58066782-70b4ad80-7b50-11e9-9b23-910b4338227d.png)
+#### QR Not Expired
+![QR Not Expired](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/QRNotExpired.png)
+
+#### QR Expired
+![QR Expired](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/QRExpired.png)
 
 
 # F.A.Q.
