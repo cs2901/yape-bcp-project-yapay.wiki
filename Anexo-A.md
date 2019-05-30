@@ -118,10 +118,10 @@ END USE CASE
 
 END USE CASE
 
-## UC05
+## UC04
 **System:** Online shopping platform
 
-**Use Case:** UC05 Collect information about the payments done with YaPay
+**Use Case:** UC04 Collect information about the payments done with YaPay
 
 **Actor:** Online shopper
 
@@ -129,7 +129,7 @@ END USE CASE
 
 **MSS:**
 1. Online shopper decides to pay with Yape
-2. Online shopper scans (UC01)
+2. Online shopper scans (UC02)
 3. Frontend displays confirmation message
 4. Backend sends report of transaction to the analytic service
 5. Data is collected
