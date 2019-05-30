@@ -102,6 +102,12 @@ The Data Report component sends payment reports to the Yape Team Report Handler.
 ##### Class Diagram of Component
 ![Data Report Class Diagram](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/data_report.png)
 
+#### Component: Company
+##### Description
+The company associated with the e-commerce
+#### Class Diagram of component
+![Company](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/company.png)
+
 ### Interactions between components
 #### Show QR
 ![Show QR](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/ShowQR.png)
