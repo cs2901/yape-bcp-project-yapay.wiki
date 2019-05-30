@@ -41,7 +41,9 @@
 
 4. As an online seller, I can choose to share some of my income with Yape
 
-3. As an online shopper, I can choose from which account I can pay with and which currency.
+5. As an online shopper, I can choose from which account I can pay with and which currency
+
+6. As an online seller, I can have a data report of my sales with Yape
 
 # Use Cases
 
