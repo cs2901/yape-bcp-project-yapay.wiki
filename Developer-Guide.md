@@ -73,7 +73,7 @@ YaPay aims to provide e-commerce owners with an easy-to-implement payment gatewa
 # Design
 ## Architecture
 ### Class Diagram
-![Class Diagram](https://user-images.githubusercontent.com/33611986/58066937-1e27c100-7b51-11e9-8ad5-cb0b2d39c43e.png)
+![Class Diagram](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/class_diagram.png)
 
 ### Architecture Diagram
 ![Architecture Diagram](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/ArchitectureDiagram.png)
@@ -85,19 +85,22 @@ Note: In SpringBoot, controllers and services are implicit singletons. A Spring 
 ##### Description
 The payment component contains information about a transaction (total price and the E-commerce name to be displayed on the Yape App). It is created when the online shopper clicks on the "Pay with Yape" option. Consequently, the payment object can be an incomplete transaction (where online shopper has not payed yet).
 ##### Class Diagram of Component
-![Payment Class Diagram](https://user-images.githubusercontent.com/33611986/58066391-cd16cd80-7b4e-11e9-9f1f-1b9d397652a8.png)
+![Payment Class Diagram](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/payment.png)
+![Payment Controller](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/payment_controller.png)
+![Payment DAO](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/payment_dao.png)
+![Payment Service](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/payment_service.png)
 
 #### Component: QR
 ##### Description
 The QR component contains all the payment object information. It generates the QR Code that will transfer data to the Yape App Scanner. Additionally it has an expiracy datetime, after which the QR Code is obsolete.
 ##### Class Diagram of Component
-![Payment Class Diagram](https://user-images.githubusercontent.com/33611986/58066408-db64e980-7b4e-11e9-89de-bf1b04829f8f.png)
+![QR Object](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/qr.png)
 
 #### Component: Data Report
 ##### Description
 The Data Report component sends payment reports to the Yape Team Report Handler. It is important to note that only complete payments are send.
 ##### Class Diagram of Component
-![Data Report Class Diagram](https://user-images.githubusercontent.com/33611986/58066424-e7e94200-7b4e-11e9-9d81-23e3d04a379a.png)
+![Data Report Class Diagram](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/data_report.png)
 
 ### Interactions between components
 #### Show QR
