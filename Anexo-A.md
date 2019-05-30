@@ -46,7 +46,7 @@
 6. As an online seller, I can have a data report of my sales with Yape
 
 # Use Cases
-
+![Use Case Diagram](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/UseCaseDiagram.png)
 ## UC01
 **System:** Online shopping platform
 
