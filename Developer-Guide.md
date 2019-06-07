@@ -86,13 +86,13 @@ Note: In SpringBoot, controllers and services are implicit singletons. A Spring 
 The payment component contains information about a transaction (total price and the E-commerce name to be displayed on the Yape App). It is created when the online shopper clicks on the "Pay with Yape" option. Consequently, the payment object can be an incomplete transaction (where online shopper has not payed yet).
 ##### Class Diagram of Component
 <!---Payment model-->
-<img src="https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/payment.png" width="200px"> 
+<img src="https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/payment.png" width="200px"> <br>
 <!---Payment controller-->
-<img src="https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/payment_controller.png" width="200px">
+<img src="https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/payment_controller.png" width="200px"><br>
 <!---Payment DAO-->
-<img src="https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/payment_dao.png" width="200px">
+<img src="https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/payment_dao.png" width="200px"><br>
 <!---Payment service-->
-<img src="https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/payment_service.png" width="200px">
+<img src="https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/payment_service.png" width="200px"><br>
 
 #### Component: QR
 ##### Description
