@@ -86,7 +86,7 @@ Note: In SpringBoot, controllers and services are implicit singletons. A Spring 
 The payment component contains information about a transaction (total price and the E-commerce name to be displayed on the Yape App). It is created when the online shopper clicks on the "Pay with Yape" option. Consequently, the payment object can be an incomplete transaction (where online shopper has not payed yet).
 ##### Class Diagram of Component
 <!---Payment model-->
-<img src="https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/payment.png" width="200px" style="margin-left: auto; margin-right: auto;"> <br>
+<img src="https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/payment.png" width="200px"> <br>
 <!---Payment controller-->
 <img src="https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/payment_controller.png" width="200px">
 <!---Payment DAO-->
@@ -98,19 +98,22 @@ The payment component contains information about a transaction (total price and 
 ##### Description
 The QR component contains all the payment object information. It generates the QR Code that will transfer data to the Yape App Scanner. Additionally it has an expiracy datetime, after which the QR Code is obsolete.
 ##### Class Diagram of Component
-![QR Object](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/qr.png)
+<!---Qr Model-->
+<img src="https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/qr.png" width="200px">
 
 #### Component: Data Report
 ##### Description
 The Data Report component sends payment reports to the Yape Team Report Handler. It is important to note that only complete payments are send.
 ##### Class Diagram of Component
-![Data Report Class Diagram](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/data_report.png)
+<!---Data Report Model-->
+<img src="https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/data_report.png" width="200px">
 
 #### Component: Company
 ##### Description
 The company associated with the e-commerce
 #### Class Diagram of component
-![Company](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/company.png)
+<!---Company Model-->
+<img src="https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/company.png" width="200px">
 
 ### Interactions between components
 #### Show QR
