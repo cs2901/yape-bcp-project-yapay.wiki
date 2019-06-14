@@ -120,7 +120,7 @@ The company associated with the e-commerce
 ![Show QR](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/ShowQR.png)
 
 #### Confirmation Page
-![Confirmation Page](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/ConfirmationPage.png)
+![Confirmation Page](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/ConfirmPayment.png)
 
 #### QR Not Expired
 ![QR Not Expired](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/QRNotExpired.png)
