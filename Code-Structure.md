@@ -30,21 +30,21 @@ yapay-spring-boot
     ├── yapay-spring-boot.iml
     └── yapay.log
 ```
-# Frontend (Dummy e-commerce webpage & YaPay website)
+# Frontend (YaPay website)
 ```
-root
-├── css
+.
+├── README.md
+├── package.json
+├── public
+│   └── index.html
+├── src
+│   ├── App.vue
+│   ├── assets
 │   ├── components
-│   ├── elements
-│   ├── generic
-│   ├── objects
-│   ├── settings
-│   ├── tools
-│   └── trumps
-├── img
-├── index.html
-└── js
-    └── bootstrap.min.js
+│   ├── css
+│   ├── images
+│   └── main.js
+└── vue.config.js
 ```
 
 # Dummy Yape App
