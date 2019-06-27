@@ -1,1 +1,0 @@
-![Component Diagram](https://user-images.githubusercontent.com/38139707/57269594-aab08a80-704d-11e9-86ae-1c69411d01e7.png)
