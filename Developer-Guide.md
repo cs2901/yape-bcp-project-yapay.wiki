@@ -94,13 +94,6 @@ The payment component contains information about a transaction (total price and 
 <!---Payment service-->
 <img src="https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/payment_service.png" width="200px">
 
-#### Component: QR
-##### Description
-The QR component contains all the payment object information. It generates the QR Code that will transfer data to the Yape App Scanner. Additionally it has an expiracy datetime, after which the QR Code is obsolete.
-##### Class Diagram of Component
-<!---Qr Model-->
-<img src="https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/qr.png" width="200px">
-
 #### Component: Data Report
 ##### Description
 The Data Report component sends payment reports to the Yape Team Report Handler. It is important to note that only complete payments are send.
