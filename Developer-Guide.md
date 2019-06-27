@@ -122,6 +122,11 @@ The company associated with the e-commerce
 #### Confirm Payment
 ![Confirm Payment](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/ConfirmPayment.png)
 
+#### QR Expired
+![Qr Expired](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/QRExpired.png)
+
+#### QR Not Expired
+![Qr Not Expired](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/QRNotExpired.png)
 
 # F.A.Q.
 * I don't understand the word *x*: Check the glossary section above.
