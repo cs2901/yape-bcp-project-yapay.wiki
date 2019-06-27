@@ -32,8 +32,7 @@ yapay-spring-boot
 ```
 # Frontend (YaPay website)
 ```
-.
-├── README.md
+yapay_frontend
 ├── package.json
 ├── public
 │   └── index.html
