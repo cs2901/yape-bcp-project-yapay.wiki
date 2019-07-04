@@ -121,7 +121,7 @@ The company associated with the e-commerce
 
 # Glossary
 * **Springboot**: Java Framework used to create microservices.
-* **Spring bean**: A bean is an object that is instantiated, assembled, and otherwise managed by a Spring IoC container (Springboot documentation)[https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#beans-introduction].
+* **Spring bean**: A bean is an object that is instantiated, assembled, and otherwise managed by a Spring IoC container [Springboot documentation](https://docs.spring.io/spring/docs/current/spring-framework-reference/core.html#beans-introduction).
 * **Spring IoC**: Spring Inversion of Control. In Spring, is the core that manages objects from classes across the application and creates its dependencies.
 * **E-commerce**: Is the buying and selling of goods or services using the internet, and the transfer of money and data to execute these transactions.
 * Subcomponents of each object of the YaPay backend:
