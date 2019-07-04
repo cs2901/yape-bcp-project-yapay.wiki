@@ -51,7 +51,7 @@ YaPay aims to provide e-commerce owners with an easy-to-implement payment gatewa
 ## App
 **Alessia Yi: Main screen with QR button**
 * v1.2: Place QR button that will open camera, place non-functional buttons of pay, charge, show balance
-* v1.3:  Design where the buttons and information will go (choose colors, font, size, etc)
+* v1.3: Design where the buttons and information will go (choose colors, font, size, etc)
 
 **Guillermo Franco: Open camara**
 * v1.2: App will be able to access the camera function with the press of a button. Will need camera permission.
@@ -61,11 +61,11 @@ YaPay aims to provide e-commerce owners with an easy-to-implement payment gatewa
 
 **Alessia Yi: QR scanner**
 * v1.2: Camera should read QR information
-* v1.3: After reading redirection to a page where the amount to pay is showed
+* v1.3: After reading and validating the QR redirection to a page where the amount to pay is showed
 
 **Alessia Yi: Order's total amount**
 * v1.2: Tab that will show a random amount of money to pay, the company name and a nonfunctional pay button
-* v1.3: Amount showed is linked to the QR information and a pay button  will make a transaction
+* v1.3: Amount showed is linked to the QR information and a pay button will make a transaction validating it with a JWT
 
 # Design
 ## Architecture
