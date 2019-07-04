@@ -135,3 +135,4 @@ The company associated with the e-commerce
     * **Service:** This class acts as an intermediate between the DAS/DAO and the controller of the object  
 * **Singleton Pattern**: Software design pattern where an object can be only instantiated once per class. 
 * **Spring Singleton**: Concept used in the Spring Framework to refer to a class that can only have an instance per container and bean. This is the key difference with the Singleton Pattern. For a more detailed information, [click here](https://www.javadevjournal.com/spring/spring-singleton-vs-singleton-pattern/).
+* **JWT**: Stands for JSON Web Token. It is a secure way of sending and receiving JSON data by including a digital signature. This signature allows to verify if the senders are who they say they are. For more information, [click here](https://jwt.io)
