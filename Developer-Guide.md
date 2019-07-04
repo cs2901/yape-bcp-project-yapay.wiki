@@ -116,7 +116,7 @@ The company associated with the e-commerce
 * I don't understand the word *x*: Check the glossary section above.
 * Where can I find each version feature? In the [Features by Version section](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Features-by-Version), or in this same page.
 * How does the Yapay backend work? Here, in the [Developer Guide](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Developer-Guide) check the architecture design. Still curious? All the Design section provides information about components shown in the architecture.
-* How does Yape Pay look?: We still don't have a functional version, but you can check the mockup [here](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Mock-up)
+* How does Yape Pay look?: You can check the mockup [here](https://github.com/cs2901/yape-bcp-project-yapay/wiki/Mock-up)
 
 
 # Glossary
