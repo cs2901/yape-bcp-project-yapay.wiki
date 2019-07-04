@@ -2,17 +2,17 @@
 YaPay aims to provide e-commerce owners with an easy-to-implement payment gateway without fees, based upon the Yape app by BCP. The gateway can be inserted into the seller's page and configured easily so that a Yapero can pay any order through Yape just by scanning a QR code. This project consists of developing a dummy online shopping platform and a dummy Yape App that provide these functionalities.
 
 # Features
-### Pay with Yape: Yapay
-* On the website payment section, a Yapay button will be place. When clicked, a QR will generate and show on the screen along with steps that guide the shopper how to pay. The QR contain the details of the purchase.
+### Pay with Yape
+* On the payment section of the website, a Yapay button will be in place. When clicked, a QR containing the details of the purchase will be generated and displayed along with a small guide for the shopper on how to pay. All of this is contained in a widget that is inserted in the e-commerce website. The widget was done with Vue, and receives a JSON Web Token from the backend that is then turned into a QR. This feature was done by Arturo Cuya with some help from Camila Fernandez.
 
-### Open camera to scan QR: QR
-* On the app, on the main menu, there will be a button to open a camera to scan QR. When the QR is scan successfully, it will automatic redirect the shopper to the accept payment page.
+### Scan QR 
+* On the main screen of the app, there is button that open the phone camera to scan a QR code. If the scan is successful, the app will redirect the user to the confirm payment page. The QR Scanner was done with the BarcodeScanner plugin for NativeScript. This feature was done by Guillermo Franco and Alessia Yi.
 
-### Make payment: pay
-* On the app, when the QR is scan successfully the screen will show the name of the company where the shopper is buying from along with the amount to pay. Bellow, there will be a button to pay. When clicked, the transaction via Yape will start.
+### Confirm payment
+* On the app, after the QR code is scanned, the app will decrypt the JSON Web Token and then display the name of the company where the shopper is buying from along with the amount to pay. Below, there will be a button to confirm the payment. When clicked, the transaction via Yape will start and it will send a GET request to the website so it knows the payment was confirmed. This feature was done by Alessia Yi and Guillermo Franco.
 
-### Cancel payment: cancel
-* On the app, when the QR is scan successfully the screen will show the name of the company where the shopper is buying from along with the amount to pay. Bellow, there will be a button to cancel. When clicked, it will return the shopper to the QR scanner.
+### Cancel payment
+* On the app, after the QR is scanned, the user has the option to deny the payment with the back button. This feature was implemented by Alessia Yi and Guillermo Franco.
 
 ### Send Yapay payment data to the Yape Team: Data Report
 * Data of each transaction will be stored in a database. Each week the payments will be collected and send to the Yape team handler.
