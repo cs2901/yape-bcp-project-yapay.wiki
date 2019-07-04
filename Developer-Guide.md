@@ -93,7 +93,7 @@ The payment component contains information about a transaction (total price and 
 
 #### Component: Data Report Scheduler
 ##### Description
-The Data Report Scheduler component starts and scheduled task every day at midnight. It collects all confirmed payments of the day before, creates the Data Report and sends it to the Yape Handler.
+The Data Report Scheduler component starts a scheduled task every day at midnight. It collects all confirmed payments of the day before, creates the Data Report and sends it to the Yape Handler.
 ##### Class Diagram of Component
 <!---Data Report Model-->
 <img src="https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/class_diagrams/data_report_scheduler.png" width="200px">
