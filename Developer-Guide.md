@@ -107,10 +107,13 @@ The company associated with the e-commerce
 
 ### Interactions between components
 #### Show QR
-![Show QR](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/ShowQR.png)
+![Show QR](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/interaction_components/ShowQR.png)
+
+#### Renew QR
+![Renew QR](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/interaction_components/RenewQR.png)
 
 #### Confirm Payment
-![Confirm Payment](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/ConfirmPayment.png)
+![Confirm Payment](https://github.com/cs2901/yape-bcp-project-yapay/blob/master/diagrams/interaction_components/ConfirmPayment.png)
 
 # F.A.Q.
 * I don't understand the word *x*: Check the glossary section above.
